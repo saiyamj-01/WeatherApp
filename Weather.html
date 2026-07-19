@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather DashBoard</title>
+    <link rel="stylesheet" href="Weather.css">
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.13.2/dist/axios.min.js"></script>
+    
+    <div class="box">
+        <h1>Weather DashBoard</h1>/
+        <div class="search">
+            <input placeholder="City Name" type="text">
+            <i class="fa-solid fa-magnifying-glass" id="button"></i>
+        </div>
+        <div class="weather">
+            <img src="assets/rain.png" class="weathericon">
+            <div class="tempbox">
+                <div class="temp">
+                    <p class="maxtemp">20°C</p>
+                    <p class="temp_max">Max Temperature</p>
+                </div>
+                <div class="temp">
+                    <p class="mintemp">10°C</p>
+                    <p class="temp_min">Min Temperature</p>
+                </div>
+            </div>
+            <h2 class="city">Delhi</h2>
+            <div class="details">
+                <div class="col">
+                    <img src="assets/humidity.png">
+                    <div class="weatherdata">
+                        <p class="humidity">50%</p>
+                        <p>Humidity</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <img src="assets/wind.png">
+                    <div class="weatherdata">
+                        <p class="wind">15 Km/h</p>
+                        <p>Wind</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="Weather.js"></script>
+</body>
+</html>
